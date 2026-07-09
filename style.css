@@ -1,0 +1,72 @@
+img{
+   position: absolute;
+}
+
+.btfy{
+  width: 16%;
+  transition: all 1s;
+}
+
+.back0{
+   left: 0;
+   top: 0;
+   pointer-events: none;
+}
+
+.foo{
+  width: 6%;
+  transition: all 1s;
+}
+
+#foo0{
+  left: 380px;
+  top: 200px;
+}
+
+#foo1{
+  left: 400px;
+  top: 300px;
+}
+
+#foo2{
+  left: 550px;
+  top: 250px;
+}
+
+#foo3{
+  left: 700px;
+  top: 270px;
+}
+
+#foo4{
+  left: 790px;
+  top: 300px;
+}
+
+
+#bt0{
+   left: 150px;
+   top:400px;
+}
+
+#bt1{
+   left: 370px;
+   top: 350px;
+}
+
+#bt2{
+   left: 590px;
+   top: 433px;
+}
+
+#word{
+   background-color: rgba(255, 255, 255, 0.3);
+   color: rgba(184,24,71,1);
+   padding: 16px;
+   position: absolute;
+   left: 20px;
+   top: 40px;
+   font-size: 20px;
+   font-weight: bold;
+   pointer-events: none;
+}
